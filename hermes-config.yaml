@@ -1,0 +1,13 @@
+model: tencent/hy3-preview:free
+providers:
+  openrouter:
+    api_key: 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
+    base_url: https://openrouter.ai/api/v1
+toolsets:
+- hermes-cli
+- bash
+- browser
+- editor
+onboarding:
+  seen:
+    busy_input_prompt: true
